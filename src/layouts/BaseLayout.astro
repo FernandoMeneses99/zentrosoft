@@ -1,5 +1,6 @@
 ---
 import '../styles/main.css';
+import SpeedInsights from '@vercel/speed-insights/astro';
 
 interface Props {
   title: string;
@@ -124,5 +125,6 @@ const {
       Saltar al contenido principal
     </a>
     <slot />
+    <SpeedInsights />
   </body>
 </html>
