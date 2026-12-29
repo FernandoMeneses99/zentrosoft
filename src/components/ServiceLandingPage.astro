@@ -1,0 +1,142 @@
+---
+import Header from './Header.astro';
+import Contact from './Contact.astro';
+import Footer from './Footer.astro';
+import Floating from './Floating.astro';
+import { whatsappLink } from '../data/site';
+import type { ServiceLanding } from '../data/serviceLanding';
+
+interface Props {
+  page: ServiceLanding;
+}
+
+const { page } = Astro.props;
+const wa = whatsappLink(`Hola ZentroSoft, quiero información sobre ${page.name.toLowerCase()}.`);
+---
+
+<Header />
+<main id="contenido">
+  <section class="hero" id="inicio" aria-label={page.name}>
+    <div class="container hero-content">
+      <p class="hero-badge">
+        <span class="hero-badge-dot" aria-hidden="true"></span>
+        {page.heroBadge}
+      </p>
+      <h1>
+        {page.h1}<br />
+        <span class="highlight">{page.h1Accent}</span>
+      </h1>
+      <p class="hero-text">{page.intro}</p>
+      <div class="hero-actions">
+        <a href="#contacto" class="btn-primary">
+          Solicitar asesoría
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+            <path d="M6 12l4-4-4-4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </a>
+        <a href={wa} class="btn-outline" target="_blank" rel="noopener noreferrer">Hablar por WhatsApp</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="value-prop" aria-label="Problemas que resolvemos">
+    <div class="container">
+      <div class="value-prop-header">
+        <div class="section-label">Problemas que resolvemos</div>
+        <h2 class="section-title">Una solución pensada para tu operación</h2>
+        <p class="section-subtitle">Convertimos necesidades reales de negocio en software útil, claro y fácil de adoptar.</p>
+      </div>
+      <div class="value-grid">
+        {page.problems.map((item) => (
+          <div class="value-card">
+            <h3>{item.title}</h3>
+            <p>{item.text}</p>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="about" aria-label="Qué incluye el servicio">
+    <div class="container">
+      <div class="about-header">
+        <div class="about-header-text">
+          <div class="section-label">Qué incluye</div>
+          <h2 class="section-title">Todo lo que necesitas para lanzar bien</h2>
+          <p class="section-subtitle">Alcance claro, acompañamiento cercano y foco en resultados de negocio.</p>
+        </div>
+      </div>
+      <div class="about-values">
+        <div class="about-values-grid">
+          {page.includes.map((item) => (
+            <div class="about-value-item">
+              <div class="about-value-dot"></div>
+              <div><h4>{item}</h4></div>
+            </div>
+          ))}
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="process-section" aria-label="Resultados">
+    <div class="container">
+      <div class="value-prop-header">
+        <div class="section-label">Resultados</div>
+        <h2 class="section-title">Lo que obtienes con ZentroSoft</h2>
+      </div>
+      <div class="process-grid">
+        {page.outcomes.map((item, i) => (
+          <div class="process-card">
+            <div class="process-step">{i + 1}</div>
+            <h3>{item}</h3>
+            <p>Trabajamos con enfoque práctico para que la solución genere impacto real en tu operación.</p>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-band" aria-label="Contacto rápido">
+    <div class="container">
+      <div class="cta-band-inner">
+        <div class="cta-band-text">
+          <span class="cta-band-tag">Respuesta en menos de 24h</span>
+          <h2>¿Hablamos de tu proyecto?</h2>
+          <p>Cuéntanos qué necesitas y te damos una propuesta clara: alcance, plazos y precio.</p>
+        </div>
+        <a href="#contacto" class="btn-primary cta-band-btn">
+          Solicitar propuesta
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+            <path d="M6 12l4-4-4-4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="faq-section" id="faq" aria-label="Preguntas frecuentes">
+    <div class="container">
+      <div class="value-prop-header">
+        <div class="section-label">Preguntas frecuentes</div>
+        <h2 class="section-title">Resolvemos tus dudas</h2>
+      </div>
+      <div class="faq-list">
+        {page.faqs.map((faq) => (
+          <details class="faq-item">
+            <summary>
+              <span>{faq.question}</span>
+              <svg class="faq-chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="6 9 12 15 18 9"></polyline>
+              </svg>
+            </summary>
+            <p>{faq.answer}</p>
+          </details>
+        ))}
+      </div>
+    </div>
+  </section>
+</main>
+<Contact />
+<Footer />
+<Floating />

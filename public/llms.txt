@@ -32,6 +32,9 @@ JavaScript, Next.js, Tailwind CSS, Laravel, PHP, Bootstrap, MySQL, PostgreSQL, W
 
 ## Páginas principales
 - Inicio: https://zentrosoft.dev/
+- Desarrollo de software a medida: https://zentrosoft.dev/desarrollo-software-a-medida.html
+- Desarrollo de aplicaciones web: https://zentrosoft.dev/desarrollo-aplicaciones-web.html
+- Landing pages y SEO: https://zentrosoft.dev/landing-pages-seo.html
 - VelarisPOS: https://zentrosoft.dev/velarispos.html
 - Política de privacidad: https://zentrosoft.dev/politica-privacidad.html
 - Política de cookies: https://zentrosoft.dev/politica-cookies.html

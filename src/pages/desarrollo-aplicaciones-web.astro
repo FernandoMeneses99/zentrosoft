@@ -1,0 +1,35 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import ServiceLandingPage from '../components/ServiceLandingPage.astro';
+import { getServiceLanding, serviceLandingJsonLd } from '../data/serviceLanding';
+import { SITE_URL } from '../data/site';
+
+const page = getServiceLanding('desarrollo-aplicaciones-web');
+const jsonLd = serviceLandingJsonLd(page);
+---
+
+<BaseLayout
+  title={page.title}
+  description={page.description}
+  canonical={`${SITE_URL}${page.path}`}
+  ogUrl={`${SITE_URL}${page.path}`}
+  keywords={page.keywords}
+  jsonLd={jsonLd}
+>
+  <ServiceLandingPage page={page} />
+  <script>
+    import { initCookieConsent } from '../scripts/cookie-consent';
+    import { initContactForm } from '../scripts/contact-form';
+    import { initHeaderScroll, initSmoothScroll, initMobileMenu, initScrollAnimations, initToTop } from '../scripts/ui';
+    import { initConversionTracking } from '../scripts/analytics';
+
+    initHeaderScroll();
+    initSmoothScroll();
+    initScrollAnimations();
+    initMobileMenu();
+    initCookieConsent();
+    initContactForm();
+    initConversionTracking();
+    initToTop();
+  </script>
+</BaseLayout>

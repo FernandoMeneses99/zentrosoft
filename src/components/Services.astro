@@ -19,6 +19,11 @@ import { services } from '../data/services';
           <div class="value-card-icon" set:html={service.icon} />
           <h3>{service.title}</h3>
           <p>{service.description}</p>
+          {service.href && (
+            <a href={service.href} style="margin-top:auto;padding-top:16px;font-weight:600;color:var(--color-primary);text-decoration:none;">
+              Ver servicio →
+            </a>
+          )}
         </div>
       ))}
     </div>

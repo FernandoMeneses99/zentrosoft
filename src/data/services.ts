@@ -3,6 +3,7 @@ export interface Service {
   description: string;
   icon: string;
   accent: 'blue' | 'green';
+  href?: string;
 }
 
 const svgOpen = (accent: 'blue' | 'green') =>
@@ -11,6 +12,7 @@ const svgOpen = (accent: 'blue' | 'green') =>
 export const services: Service[] = [
   {
     title: 'Creación de Landing Pages',
+    href: '/landing-pages-seo.html',
     description:
       'Diseño, desarrollo e implementación de páginas de aterrizaje enfocadas en la conversión y CTAs efectivas que transforman visitas en clientes.',
     accent: 'blue',
@@ -53,6 +55,7 @@ export const services: Service[] = [
   },
   {
     title: 'Software a Medida',
+    href: '/desarrollo-software-a-medida.html',
     description:
       'Desarrollo de software personalizado y sistemas web adaptados 100% a tu operación. Creación de plataformas digitales y aplicaciones empresariales que automatizan procesos y hacen crecer tu negocio.',
     accent: 'blue',
@@ -60,6 +63,7 @@ export const services: Service[] = [
   },
   {
     title: 'Desarrollo de Aplicaciones Web',
+    href: '/desarrollo-aplicaciones-web.html',
     description:
       'Creamos aplicaciones web escalables y seguras como plataforma SaaS, software empresarial y sistemas en la nube. Soluciones de automatización de procesos listas para operar en cualquier dispositivo.',
     accent: 'green',
