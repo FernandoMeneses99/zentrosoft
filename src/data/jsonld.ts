@@ -6,7 +6,7 @@ export const homeJsonLd = {
   '@context': 'https://schema.org',
   '@graph': [
     {
-      '@type': 'Organization',
+      '@type': ['Organization', 'ProfessionalService'],
       '@id': 'https://zentrosoft.dev/#organization',
       name: 'ZentroSoft',
       alternateName: 'ZentroSoft - Agencia de Desarrollo Web y Software a Medida',
