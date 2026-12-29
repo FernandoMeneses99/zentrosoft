@@ -17,10 +17,13 @@ export const homeJsonLd = {
         width: 280,
         height: 80,
       },
+      image: 'https://zentrosoft.dev/img/og-cover.png',
       description:
         'ZentroSoft es una empresa de desarrollo de software y agencia de desarrollo web en Bogotá, especializada en software a medida, desarrollo de aplicaciones web, desarrollo SaaS, landing pages, optimización SEO, desarrollo frontend, consultoría, soporte técnico y mantenimiento web para pymes y emprendedores.',
       slogan: 'Centraliza. Automatiza. Crece.',
       foundingDate: '2025',
+      email: 'zentrosoft.co@gmail.com',
+      telephone: '+573009047298',
       address: {
         '@type': 'PostalAddress',
         addressLocality: 'Bogotá',
@@ -31,6 +34,11 @@ export const homeJsonLd = {
         '@type': 'Country',
         name: 'Colombia',
       },
+      sameAs: [
+        'https://www.linkedin.com/company/zentrosoftco/',
+        'https://www.instagram.com/zentrosoft.co/',
+        'https://www.facebook.com/zentrosoftco/',
+      ],
       knowsAbout: [
         'JavaScript',
         'Next.js',
@@ -42,12 +50,17 @@ export const homeJsonLd = {
         'PostgreSQL',
         'WordPress',
         'SEO',
+        'Desarrollo de software a medida',
+        'Desarrollo web',
+        'SaaS',
       ],
       contactPoint: {
         '@type': 'ContactPoint',
         contactType: 'sales',
         email: 'zentrosoft.co@gmail.com',
-        availableLanguage: 'Spanish',
+        telephone: '+573009047298',
+        availableLanguage: ['Spanish', 'es'],
+        areaServed: 'CO',
       },
     },
     {
