@@ -15,7 +15,7 @@ import { vpStackTiles, vpTechItems } from '../data/velaris';
       <div class="stack-grid">
         {vpStackTiles.map((tile) => (
           <span class="stack-tile" role="img" aria-label={tile.label} title={tile.label}>
-            <img src={tile.img} alt="" loading="lazy" width="38" height="38" />
+            <img src={tile.img} alt={tile.label} loading="lazy" width="38" height="38" />
           </span>
         ))}
       </div>
